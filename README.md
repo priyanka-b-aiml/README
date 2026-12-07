@@ -1,203 +1,187 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A102B,30:2E1065,65:6D28D9,100:A855F7&height=250&section=header&text=PRIYANKA%20BALAMURUGAN&fontSize=38&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20MACHINE%20LEARNING&descAlignY=58&descSize=14&descColor=D8B4FE" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A102B,30:2E1065,65:6D28D9,100:A855F7&height=220&section=header&text=AI%20%7C%20ML%20%7C%20DATA%20SCIENCE&fontSize=32&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=C4B5FD&center=true&vCenter=true&width=700&lines=AI+%26+Machine+Learning+Student;Aspiring+AI%2FML+Engineer;Building+Ideas+Into+Reality;Learn.+Build.+Innovate." alt="Typing SVG" />
+# Hi, I'm Priyanka! 👋
 
-<br/>
+### B.Tech Artificial Intelligence & Machine Learning Student
 
-<a href="https://github.com/priyanka-b-aiml">
-<img src="https://img.shields.io/badge/GitHub-Priyanka--B--AIML-7C3AED?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+🎓 Rajalakshmi Engineering College, Chennai | Class of 2029  
+🤖 Exploring Artificial Intelligence, Machine Learning & Generative AI  
+📊 Interested in Data Science, Intelligent Systems & Software Development
 
-<img src="https://img.shields.io/badge/FOCUS-Artificial%20Intelligence-2E1065?style=for-the-badge&labelColor=1A102B" />
-<img src="https://img.shields.io/badge/GOAL-Aspiring%20AI%20Engineer-6D28D9?style=for-the-badge&labelColor=1A102B" />
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/priyanka-b-aiml)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanka-balamurugan-471915382/)
 
 </div>
 
 ---
 
-<h2 align="center">✦ ABOUT ME ✦</h2>
+## 💜 About Me
 
-<img align="right" width="240" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding animation" />
+I'm a second-year B.Tech student specializing in Artificial Intelligence and Machine Learning at Rajalakshmi Engineering College.
 
-🎓 Artificial Intelligence & Machine Learning student
+I'm passionate about exploring AI technologies, analysing data, building practical projects, and continuously improving my technical skills.
 
-🏫 Rajalakshmi Engineering College, Chennai
-
-🤖 Interested in AI, ML and intelligent applications
-
-💻 Strengthening programming and problem-solving skills
-
-🧩 Practising Data Structures & Algorithms
-
-🌱 Learning through practical projects
-
-🚀 Preparing for internships and placements
-
-✨ Focused on continuous growth and innovation
-
-<br clear="right"/>
+- 🤖 Exploring AI, Machine Learning and Generative AI
+- 📊 Practising data analysis and visualization
+- 🧠 Learning machine learning workflows and model development
+- 🌐 Building interactive applications using Streamlit
+- ☁️ Exploring cloud computing fundamentals
+- 🚀 Learning through internships, courses and hands-on projects
 
 ---
 
-<h2 align="center">✦ TECH STACK ✦</h2>
+## 🛠️ Technical Skills
 
-<h3 align="center">Programming Languages</h3>
+**Programming Languages**
 
-<div align="center">
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-<img src="https://img.shields.io/badge/C-1A102B?style=for-the-badge&logo=c&logoColor=A78BFA" />
-<img src="https://img.shields.io/badge/Java-1A102B?style=for-the-badge&logo=openjdk&logoColor=C4B5FD" />
-<img src="https://img.shields.io/badge/Python-1A102B?style=for-the-badge&logo=python&logoColor=A78BFA" />
+**Data Science & Machine Learning**
 
-</div>
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
-<h3 align="center">Web Development</h3>
+**Tools & Platforms**
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/HTML5-1A102B?style=for-the-badge&logo=html5&logoColor=C4B5FD" />
-<img src="https://img.shields.io/badge/CSS3-1A102B?style=for-the-badge&logo=css3&logoColor=A78BFA" />
-<img src="https://img.shields.io/badge/JavaScript-1A102B?style=for-the-badge&logo=javascript&logoColor=D8B4FE" />
-<img src="https://img.shields.io/badge/React-1A102B?style=for-the-badge&logo=react&logoColor=C4B5FD" />
-
-</div>
-
-<h3 align="center">Database & Tools</h3>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/MySQL-1A102B?style=for-the-badge&logo=mysql&logoColor=A78BFA" />
-<img src="https://img.shields.io/badge/Git-1A102B?style=for-the-badge&logo=git&logoColor=C4B5FD" />
-<img src="https://img.shields.io/badge/GitHub-1A102B?style=for-the-badge&logo=github&logoColor=D8B4FE" />
-<img src="https://img.shields.io/badge/VS_Code-1A102B?style=for-the-badge&logo=visualstudiocode&logoColor=A78BFA" />
-
-</div>
-
-<h3 align="center">AI & Data Science</h3>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Machine_Learning-2E1065?style=for-the-badge&logoColor=FFFFFF" />
-<img src="https://img.shields.io/badge/NumPy-2E1065?style=for-the-badge&logo=numpy&logoColor=C4B5FD" />
-<img src="https://img.shields.io/badge/Pandas-2E1065?style=for-the-badge&logo=pandas&logoColor=D8B4FE" />
-
-</div>
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 
 ---
 
-<h2 align="center">✦ CURRENTLY LEARNING ✦</h2>
+## 💼 Internship Journey
 
-<div align="center">
+### 🤖 Approtech R&D Solutions Pvt. Ltd.
+**Machine Learning Intern — Selected**
 
-| Area | Learning Focus |
-|:---|:---|
-| ☕ Java | Object-Oriented Programming |
-| 🐍 Python | Programming fundamentals |
-| 🧩 DSA | Data Structures & Algorithms |
-| 🗄️ SQL | MySQL and database concepts |
-| 🤖 AI/ML | Machine Learning fundamentals |
-| 📊 Data Science | NumPy and Pandas |
-| 🌐 Development | React and Full-Stack Development |
-| ☁️ Cloud | AWS fundamentals |
+Selected for a Machine Learning internship. Looking forward to strengthening my ML knowledge, developing practical skills and exploring real-world applications.
 
-</div>
+### 📊 InternCircle
+**Virtual Intern — Data Science & AI**
 
----
+Exploring data science and AI through project-based learning, including data analysis, visualization, machine learning and an interactive prediction application.
 
-<h2 align="center">✦ FEATURED PROJECTS ✦</h2>
+### 🌐 CodeAlpha
+**Full Stack Development Intern — Selected**
 
-<h3>01. 💜 Skill Gap Analyzer</h3>
-
-A project focused on helping learners identify the skills needed for their target careers and discover what to learn next.
-
-- 🎯 Career-based skill analysis
-- 📊 Skill gap visualization
-- 🧭 Personalized learning roadmap
-- 🚀 Career readiness assessment
-
-**Technologies:** HTML, CSS, JavaScript; AI/ML integration planned.
-
-<h3>02. 💜 Digital Queue Management System</h3>
-
-A college team project designed to simplify queue management through digital token generation and queue status tracking.
-
-- 🎫 Digital token generation
-- 📊 Live queue status
-- 🏫 Service selection
-- 💻 User-friendly interface
-
-**Technologies:** HTML, CSS, JavaScript, Java, and MySQL.
+Selected for a virtual internship opportunity focused on practical assignments and software development projects.
 
 ---
 
-<h2 align="center">✦ GITHUB STATISTICS ✦</h2>
+## 🚀 Featured Projects
 
-<div align="center">
+### 01. 🚢 Titanic Exploratory Data Analysis
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=priyanka-b-aiml&show_icons=true&bg_color=1A102B&title_color=C4B5FD&text_color=E9D5FF&icon_color=A855F7&border_color=6D28D9&hide_border=false" alt="GitHub Stats" />
+Explored the Titanic dataset to understand passenger characteristics, survival patterns and relationships between variables.
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanka-b-aiml&layout=compact&bg_color=1A102B&title_color=C4B5FD&text_color=E9D5FF&border_color=6D28D9&hide_border=false" alt="Top Languages" />
+**Technologies:** Python, Pandas, Data Analysis
 
-<br/><br/>
+🔗 [GitHub Repository](https://github.com/priyanka-b-aiml/interncircle-titanic-eda)
 
-<img width="75%" src="https://streak-stats.demolab.com?user=priyanka-b-aiml&background=1A102B&ring=A855F7&fire=C4B5FD&currStreakLabel=C4B5FD&sideLabels=D8B4FE&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A78BFA&border=6D28D9" alt="GitHub Streak" />
+### 02. 📊 Data Visualization
 
-<br/><br/>
+Analysed datasets and created visualizations to identify patterns, trends and meaningful insights.
 
-<img src="https://github-profile-trophy.vercel.app/?username=priyanka-b-aiml&theme=discord&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
+**Technologies:** Python, Pandas, Matplotlib
 
-</div>
+🔗 [GitHub Repository](https://github.com/priyanka-b-aiml/interncircle-data-visualization)
+
+### 03. 🛍️ E-commerce Sales Trend Analysis
+
+Analysed simulated e-commerce sales data to explore revenue trends, product categories and sales performance.
+
+**Technologies:** Python, Pandas, Data Visualization
+
+🔗 [GitHub Repository](https://github.com/priyanka-b-aiml/interncircle-sales-trend-analysis)
+
+### 04. 🤖 Titanic Survival Prediction
+
+Developed a machine learning classification project to predict passenger survival using selected passenger features.
+
+**Technologies:** Python, Pandas, Scikit-learn
+
+🔗 [GitHub Repository](https://github.com/priyanka-b-aiml/interncircle-titanic-survival-prediction)
+
+### 05. 🌐 Interactive Titanic Survival Prediction App
+
+Built and deployed an interactive Streamlit application that accepts passenger details and displays a machine learning prediction.
+
+**Technologies:** Python, Streamlit, Scikit-learn
+
+🌐 [Live Demo](https://priyanka-b-aiml-interncircle-titanic-ml-app-app-0mqk40.streamlit.app/)
+
+🔗 [GitHub Repository](https://github.com/priyanka-b-aiml/interncircle-titanic-ml-app)
+
+### 06. 🧩 Skill Gap Analyzer
+
+A project focused on helping learners explore relevant skills and identify areas for further learning.
+
+### 07. 🎟️ Digital Queue Management System
+
+A project focused on digital token generation and queue status tracking to improve queue management.
 
 ---
 
-<h2 align="center">✦ MY GOALS ✦</h2>
+## 🎓 Courses & Certifications
 
-<div align="center">
+### Artificial Intelligence & Generative AI
 
-💜 Strengthen programming fundamentals
+- **Agentic AI: Build Your First Agentic AI System** — LinkedIn Learning
+- **Introduction to Generative AI** — Google Cloud, through Google Skills
+- **Artificial Intelligence Foundations: Machine Learning** — LinkedIn Learning
+- **Prompt Engineering Masterclass** — Intellaxa Club, Rajalakshmi Engineering College
 
-✦ Improve DSA and problem-solving skills
+### Cloud Computing
 
-🤖 Build practical AI/ML projects
+- **AWS Certified Cloud Practitioner (CLF-C02) Cert Prep** — LinkedIn Learning
 
-💻 Develop full-stack development skills
-
-🏆 Complete relevant certifications
-
-🚀 Participate in hackathons and technical events
-
-💼 Prepare for internships and placements
-
-✨ Build a strong technical portfolio
-
-</div>
+*Course completion does not necessarily mean a separate professional certification exam has been passed.*
 
 ---
 
-<h2 align="center">✦ CONNECT WITH ME ✦</h2>
+## 🌟 Learning & Professional Development
+
+- Participated in the six-day Personality Development Training at Rajalakshmi Engineering College.
+- Attended the **Placement Decoded** session organized by AT Speaks.
+- Explored prompt construction, advanced AI techniques and responsible AI usage through a masterclass.
+- Continuously developing communication, confidence, problem-solving and professional skills.
+
+---
+
+## 📈 Current Focus
+
+- Strengthening Python and machine learning fundamentals
+- Improving data analysis and visualization skills
+- Developing practical AI/ML projects
+- Exploring Generative AI and AI agents
+- Building and deploying interactive applications
+- Improving programming, SQL and problem-solving skills
+
+---
+
+## 🤝 Connect With Me
+
+I'm open to learning opportunities, collaborative projects and connecting with people passionate about AI, Machine Learning and software development.
+
+💼 **LinkedIn:** [Priyanka Balamurugan](https://www.linkedin.com/in/priyanka-balamurugan-471915382/)
+
+💻 **GitHub:** [priyanka-b-aiml](https://github.com/priyanka-b-aiml)
+
+---
 
 <div align="center">
 
-<a href="https://github.com/priyanka-b-aiml">
-<img src="https://img.shields.io/badge/GitHub-1A102B?style=for-the-badge&logo=github&logoColor=C4B5FD" />
-</a>
+### ✨ Learn with Purpose. Build with Passion. Grow Every Day. 💜
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-2E1065?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" />
-</a>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-**✦ LEARN WITH PURPOSE. BUILD WITH PASSION. ✦**
-
-<sub>Artificial Intelligence • Machine Learning • Innovation</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A102B,30:2E1065,65:6D28D9,100:A855F7&height=140&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,50:6D28D9,100:1A102B&height=100&section=footer" width="100%" />
 
 </div>
